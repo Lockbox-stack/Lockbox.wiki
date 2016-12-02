@@ -1,1 +1,0 @@
-API documentation is available at [http://docs.lockbox.apiary.io](http://docs.lockbox.apiary.io).
