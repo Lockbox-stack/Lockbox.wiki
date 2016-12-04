@@ -6,3 +6,4 @@
 * Access auditing.
 * C# _Lockbox.Client_ with full API requests coverage.
 * More tests, including End-to-End.
+* Comments in important parts of the source code.
