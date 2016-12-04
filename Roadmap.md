@@ -4,3 +4,5 @@
 * Other methods of encrypting data.
 * Restricted access via private networks.
 * Access auditing.
+* C# _Lockbox.Client_ with full API requests coverage.
+* More tests, including End-to-End.
