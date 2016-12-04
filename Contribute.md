@@ -1,0 +1,1 @@
+Want to contribute? Please check the **[contribution guidelines](https://github.com/lockbox-stack/lockbox/blob/master/CONTRIBUTING.md)**.
